@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Grade de Horários</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1 id="titulo">Grade de Horários</h1>
+    <p id="semestre" class="muted"></p>
+  </header>
+
+  <main>
+    <section class="filtros">
+      <div class="campo">
+        <label for="f-professor">Professor</label>
+        <select id="f-professor">
+          <option value="">Todos</option>
+        </select>
+      </div>
+
+      <div class="campo">
+        <label for="f-dia">Dia da semana</label>
+        <select id="f-dia">
+          <option value="">Todos</option>
+          <option>Segunda</option>
+          <option>Terça</option>
+          <option>Quarta</option>
+          <option>Quinta</option>
+          <option>Sexta</option>
+        </select>
+      </div>
+
+      <div class="campo">
+        <label for="f-campus">Campus</label>
+        <select id="f-campus">
+          <option value="">Todos</option>
+          <option value="NG">NG</option>
+          <option value="NS">NS</option>
+        </select>
+      </div>
+    </section>
+
+    <section id="grade-secao" class="oculto">
+      <h2>Grade do professor</h2>
+      <div class="tabela-wrap">
+        <table id="tabela-grade"></table>
+      </div>
+    </section>
+
+    <section>
+      <p id="contador" class="muted"></p>
+      <div class="tabela-wrap">
+        <table id="tabela-resultados">
+          <thead>
+            <tr>
+              <th>Bloco</th>
+              <th>Dia</th>
+              <th>Disciplina</th>
+              <th>Professor</th>
+              <th>Campus</th>
+            </tr>
+          </thead>
+          <tbody id="corpo-resultados"></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
